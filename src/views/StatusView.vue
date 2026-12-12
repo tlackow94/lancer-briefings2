@@ -105,24 +105,34 @@ export default {
 		};
 	},
 	computed: {},
+	watch: {
+		// Missions load in the background; show the briefing as soon as they arrive
+		missions: {
+			handler() {
+				this.selectMission(this.missionSlug);
+			},
+			deep: true,
+			immediate: true,
+		},
+	},
 	created() {
 		this.setAnimate();
 		this.setClockAnimateDelay();
 	},
-	beforeUpdate() {
-		// initial set
-		this.selectMission(this.missionSlug);
-	},
 	mounted() {
-		// need to set on re-mount
-		if (this.missions.length > 0) {
-			this.selectMission(this.missions[0].slug);
-		}
+		this.selectMission(this.missionSlug);
 	},
 	methods: {
 		selectMission(slug) {
-			this.missionSlug = slug;
-			let m = this.missions.find(x => x.slug === this.missionSlug);
+			if (!this.missions.length) {
+				this.missionMarkdown = "";
+				return;
+			}
+			const find = (s) => this.missions.find(x => String(x.slug).trim() === String(s || "").trim());
+			// Requested mission, else the config's initialSlug, else the newest mission
+			const newest = this.missions.reduce((a, b) => (Number(b.slug) > Number(a.slug) ? b : a));
+			const m = find(slug) || find(this.initialSlug) || newest;
+			this.missionSlug = m.slug;
 			this.missionMarkdown = m.content;
 		},
 		setAnimate() {

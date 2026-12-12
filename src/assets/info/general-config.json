@@ -1,5 +1,5 @@
 {
-  "initialSlug": "001",
+  "initialSlug": "",
   "planetPath": "/planet.webm",
   "animate": true,
   "defaultTitle": "MSMC |",
@@ -8,8 +8,8 @@
     "planet": "Cressidium",
     "year": "5017u",
     "system": "",
-    "gate": "Rào Cỏ",
-    "ring": "Annamite",
+    "gate": "",
+    "ring": "",
     "headerTitle": "Red Right Hand",
     "headerSubtitle": "",
     "subheaderTitle": "Should intermittent vengeance...",

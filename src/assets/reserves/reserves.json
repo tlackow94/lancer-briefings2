@@ -1,2 +1,25 @@
 [
+{
+    "type": "Exotic Gear",
+    "name": "ADJUTANT-Class Comp/CON",
+    "description": "Gain +1 Talent Rank and Active Assist Free Action"
+    
+  },
+{
+    "type": "Exotic Gear",
+    "name": "Pattern-C Advanced Charges",
+    "description": "Limited systems that can be thrown as a grenade that inflicts Lock On or deployed as a remotely detonated mine"
+  },
+{
+    "type": "Exotic Gear",
+    "name": "XC-BR Battle Rifle",
+    "description": "Main Rifle, AP, Overkill, Range 10, 1d6 K. Inflicts Lock On on Crit"
+  },
+{
+    "type": "Exotic Gear",
+    "name": "XC-DPM Predator Nexus",
+    "description": "Main Nexus, Accurate, Smart, Range 10, 1d6 K, Ignores invisibility "
+
+  }
+
 ]
